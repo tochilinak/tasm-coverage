@@ -54,7 +54,10 @@ const main = async () => {
     .join('\n');
 
   console.log(result)
-  // await fs.writeFile("covered.txt", result);
+
+  if (process.argv.length >= 5) {
+    await fs.writeFile(process.argv[4], result);
+  }
 };
 
 void main();
