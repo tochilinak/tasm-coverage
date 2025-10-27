@@ -1,0 +1,20 @@
+{
+  "name": "tasm-coverage",
+  "version": "1.0.0",
+  "main": "index.ts",
+  "repository": "git@github.com:tochilinak/tasm-coverage.git",
+  "author": "tochilinak <tochilina.2002@yandex.ru>",
+  "license": "MIT",
+  "dependencies": {
+    "@tact-lang/ton-assembly": "0.0.1",
+    "@ton/core": "^0.61.0",
+    "@ton/crypto": "^3.2.0",
+    "@ton/test-utils": "^0.4.2",
+    "typescript": "^5.9.3",
+    "ts-node": "^10.9.1",
+    "@types/node": "^22.5.2"
+  },
+  "devDependencies": {
+    "@swc/core": "^1.7.22"
+  }
+}
